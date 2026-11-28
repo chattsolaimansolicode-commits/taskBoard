@@ -25,6 +25,7 @@ function addtask(){
     taskList.appendChild(li);
     input.value = "";
 }
+// add button 
 document.getElementById("add-btn").addEventListener("click", addTask);
 
 
