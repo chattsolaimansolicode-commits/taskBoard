@@ -5,5 +5,6 @@ let c = a + b
 console.log(c)
 
 function calculer(a,b){
-    
+    return a + b;
 }
+console.log(calculer(5,3));
